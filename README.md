@@ -1,10 +1,10 @@
 
 # CI/CD Best Practices — Terraform Infrastructure
 
-![CI Pipeline](https://github.com/YOUR_USERNAME/ce-lab-cicd-best-practices/actions/workflows/ci.yml/badge.svg)
-![CD Pipeline](https://github.com/YOUR_USERNAME/ce-lab-cicd-best-practices/actions/workflows/cd.yml/badge.svg)
-![Commit Lint](https://github.com/YOUR_USERNAME/ce-lab-cicd-best-practices/actions/workflows/commit-lint.yml/badge.svg)
-![Release](https://github.com/YOUR_USERNAME/ce-lab-cicd-best-practices/actions/workflows/release.yml/badge.svg)
+![CI Pipeline](/home/hquddus/Ironhack/Week6/LM5_10/m5-10-cicd-best-practices/images/ci-pipeline.png)
+![CD Pipeline](/home/hquddus/Ironhack/Week6/LM5_10/m5-10-cicd-best-practices/images/cd-pipeline.png)
+![Commit Lint](/home/hquddus/Ironhack/Week6/LM5_10/m5-10-cicd-best-practices/images/commit-lint.png)
+![Release](/home/hquddus/Ironhack/Week6/LM5_10/m5-10-cicd-best-practices/images/release-please.png)
 
 ## Architecture
 
