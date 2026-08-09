@@ -97,6 +97,11 @@ resource "aws_dynamodb_table" "app_state" {
     enabled = true
   }
 
+  ttl {
+    attribute_name = "ExpiresAt"
+    enabled        = true
+  }
+
   tags = {
     Name        = "${var.project_name}-app-state"
     Environment = var.environment
@@ -104,3 +109,5 @@ resource "aws_dynamodb_table" "app_state" {
     Team        = var.team_name
   }
 }
+
+
